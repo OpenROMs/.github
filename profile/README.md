@@ -24,9 +24,21 @@ components that can ship, break, and evolve on their own schedule.
 | **Standalone Retro Tools** | [`saturn-patcher`](https://github.com/OpenROMs/saturn-patcher) | Cross-platform Sega Saturn `.ssp` patcher — GUI + CLI (C++17 port). |
 | | [`z3ds-compress`](https://github.com/OpenROMs/z3ds-compress) | CLI to compress/decompress 3DS ROMs (`.cci`/`.cia`/`.cxi`/`.3dsx`) to Z3DS for the Azahar emulator. |
 | | [`nkit2iso`](https://github.com/OpenROMs/nkit2iso) | NKit ISO converter for GameCube and Wii. |
+| | [`ecm`](https://github.com/OpenROMs/ecm) | Lossless CD image compression that strips redundant ECC/EDC sectors. |
+| | [`chdman`](https://github.com/OpenROMs/chdman) | Standalone CHD manager extracted from MAME. |
 
 ## Install the Homebrew cask
 
 ```bash
 brew tap OpenROMs/tap
 brew install --cask openrom
+```
+
+## Get OpenROM
+
+The desktop app, releases, issue tracker, and documentation live in
+**[M5Devs/OpenROM](https://github.com/M5Devs/OpenROM)**:
+
+- [Download the latest release](https://github.com/M5Devs/OpenROM/releases/latest)
+- [Report an issue](https://github.com/M5Devs/OpenROM/issues)
+- [Read the documentation](https://github.com/M5Devs/OpenROM#readme)
