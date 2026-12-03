@@ -30,3 +30,13 @@ components that can ship, break, and evolve on their own schedule.
 ```bash
 brew tap OpenROMs/tap
 brew install --cask openrom
+```
+
+## Get OpenROM
+
+The desktop app, releases, issue tracker, and documentation live in
+**[M5Devs/OpenROM](https://github.com/M5Devs/OpenROM)**:
+
+- [Download the latest release](https://github.com/M5Devs/OpenROM/releases/latest)
+- [Report an issue](https://github.com/M5Devs/OpenROM/issues)
+- [Read the documentation](https://github.com/M5Devs/OpenROM#readme)
