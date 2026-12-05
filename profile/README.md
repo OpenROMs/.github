@@ -19,6 +19,7 @@ components that can ship, break, and evolve on their own schedule.
 | --- | --- | --- |
 | **Infrastructure & Packaging** | [`bins`](https://github.com/OpenROMs/bins) | Pre-compiled binary supply-chain metadata, checksums, and verification scripts. Binaries are hosted on SourceForge. |
 | | [`Store`](https://github.com/OpenROMs/Store) | Official plugin (`.orplug`) and theme (`.orskin`) catalog and store backend. |
+| | [`docs`](https://github.com/OpenROMs/docs) | Documentation site (Astro Starlight) published at [openroms.github.io/Docs](https://openroms.github.io/Docs/). Replaces the GitHub Wiki. |
 | | [`homebrew-tap`](https://github.com/OpenROMs/homebrew-tap) | Official Homebrew cask. Install with `brew tap OpenROMs/tap`. |
 | **Mobile** | [`Android`](https://github.com/OpenROMs/Android) | Android companion / mobile port of OpenROM. |
 | **Standalone Retro Tools** | [`saturn-patcher`](https://github.com/OpenROMs/saturn-patcher) | Cross-platform Sega Saturn `.ssp` patcher — GUI + CLI (C++17 port). |
@@ -39,6 +40,8 @@ brew install --cask openrom
 The desktop app, releases, issue tracker, and documentation live in
 **[M5Devs/OpenROM](https://github.com/M5Devs/OpenROM)**:
 
-- [Download the latest release](https://github.com/M5Devs/OpenROM/releases/latest)
+- [Download the latest release](https://openrom-store.pages.dev/download)
 - [Report an issue](https://github.com/M5Devs/OpenROM/issues)
-- [Read the documentation](https://github.com/M5Devs/OpenROM#readme)
+- [Read the documentation](https://openroms.github.io/Docs/)
+- [Browse the marketplace](https://openrom-store.pages.dev/)
+- [Project website](https://openrom.sourceforge.io/)
