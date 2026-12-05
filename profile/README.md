@@ -44,4 +44,4 @@ The desktop app, releases, issue tracker, and documentation live in
 - [Report an issue](https://github.com/M5Devs/OpenROM/issues)
 - [Read the documentation](https://openroms.github.io/Docs/)
 - [Browse the marketplace](https://openrom-store.pages.dev/)
-- [Project website](https://openrom.sourceforge.io/)
+- [Project website](https://openroms.github.io/)
