@@ -13,6 +13,13 @@ store, mobile work, packaging, and standalone retro tools. The layout follows
 Libretro's modular approach — one core application, with independently versioned
 components that can ship, break, and evolve on their own schedule.
 
+The current **v5.2.0** desktop is a C++17 core linked directly to a Qt Widgets
+GUI (Qt 5.15 and Qt 6), with no Dart or Flutter runtime. Releases ship Windows
+Setup, Portable ZIP and unsigned Microsoft Store MSIX, Linux AppImage and
+Flatpak, macOS DMG, and five headless Core CLI archives. The UI is available in
+12 locales, and Sentry crash reporting is strictly opt-in with paths, ROM names,
+usernames and CLI arguments scrubbed before sending.
+
 ## Repositories
 
 | Category | Repository | What it is |
